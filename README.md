@@ -14,15 +14,15 @@ x install matcha
 
 ## Code insight
 
-Total: **108,337** lines of code across **431** files in the top 5 languages.
+Total: **109,047** lines of code across **472** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 84,763 | 11,414 | 10,276 | 405 |
-| Json | 9,677 | 0 | 0 | 17 |
+| Go | 84,848 | 11,414 | 10,282 | 406 |
+| Json | 9,713 | 0 | 0 | 17 |
 | C | 8,352 | 92 | 1,160 | 5 |
 | Jsx | 1,395 | 13 | 50 | 2 |
-| Css | 1,192 | 29 | 105 | 2 |
+| Lua | 1,227 | 138 | 227 | 42 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **108,337** lines of code across **431** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.7.0` (2026-12-05)
-- **Last commit**: 2026-12-05
+- **Latest**: `nightlyv0` (2026-12-05)
+- **Last commit**: 2026-12-07
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,254 · **Forks**: 97 · **Open issues**: 880 · **Contributors**: 61
+- **Stars**: 1,255 · **Forks**: 97 · **Open issues**: 880 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 121 · **Merged PRs**: 747 · **Open PRs**: 17 · **Closed issues**: 843 · **Open issues**: 37 · **Commits**: 899
+- **Releases**: 121 · **Merged PRs**: 749 · **Open PRs**: 15 · **Closed issues**: 843 · **Open issues**: 37 · **Commits**: 902
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 7 | 17 | 14 | 2 | 0 | 0 |
-| last60d | 2026-10-07 | 9 | 33 | 17 | 7 | 0 | 0 |
-| 90d | 2026-09-07 | 10 | 48 | 17 | 10 | 0 | 0 |
-| last180d | 2026-06-09 | 21 | 143 | 17 | 97 | 36 | 0 |
-| 360d | 2025-12-11 | 100 | 728 | 17 | 808 | 37 | 0 |
-| last720d | 2024-12-16 | 100 | 747 | 17 | 843 | 37 | 899 |
+| 30d | 2026-11-08 | 7 | 13 | 8 | 2 | 0 | 48 |
+| last60d | 2026-10-09 | 9 | 35 | 15 | 7 | 0 | 68 |
+| 90d | 2026-09-09 | 10 | 50 | 15 | 10 | 0 | 87 |
+| last180d | 2026-06-11 | 21 | 145 | 15 | 95 | 36 | 150 |
+| 360d | 2025-12-13 | 100 | 730 | 15 | 808 | 37 | 743 |
+| last720d | 2024-12-18 | 100 | 749 | 15 | 843 | 37 | 902 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for matcha lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:36:25Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:34:01Z._
