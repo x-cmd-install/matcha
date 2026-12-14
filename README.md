@@ -14,11 +14,11 @@ x install matcha
 
 ## Code insight
 
-Total: **110,496** lines of code across **477** files in the top 5 languages.
+Total: **115,243** lines of code across **504** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 86,264 | 11,538 | 10,390 | 411 |
+| Go | 91,011 | 11,920 | 10,912 | 438 |
 | Json | 9,745 | 0 | 0 | 17 |
 | C | 8,352 | 92 | 1,160 | 5 |
 | Jsx | 1,395 | 13 | 50 | 2 |
@@ -38,22 +38,22 @@ Total: **110,496** lines of code across **477** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,267 · **Forks**: 102 · **Open issues**: 889 · **Contributors**: 63
+- **Stars**: 1,268 · **Forks**: 102 · **Open issues**: 889 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 764 · **Open PRs**: 13 · **Closed issues**: 854 · **Open issues**: 35 · **Commits**: 917
+- **Releases**: 122 · **Merged PRs**: 788 · **Open PRs**: 14 · **Closed issues**: 856 · **Open issues**: 33 · **Commits**: 941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 7 | 27 | 11 | 8 | 2 | 33 |
-| last60d | 2026-10-14 | 9 | 47 | 13 | 14 | 2 | 81 |
-| 90d | 2026-09-14 | 11 | 65 | 13 | 16 | 2 | 102 |
-| last180d | 2026-06-16 | 20 | 146 | 13 | 105 | 34 | 145 |
-| 360d | 2025-12-18 | 100 | 743 | 13 | 819 | 35 | 758 |
-| last720d | 2024-12-23 | 100 | 764 | 13 | 854 | 35 | 917 |
+| 30d | 2026-11-14 | 7 | 50 | 12 | 9 | 1 | 57 |
+| last60d | 2026-10-15 | 9 | 71 | 14 | 15 | 1 | 105 |
+| 90d | 2026-09-15 | 11 | 89 | 14 | 17 | 1 | 126 |
+| last180d | 2026-06-17 | 20 | 164 | 14 | 107 | 32 | 169 |
+| 360d | 2025-12-19 | 100 | 767 | 14 | 821 | 33 | 782 |
+| last720d | 2024-12-24 | 100 | 788 | 14 | 856 | 33 | 941 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for matcha lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:24:55Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:27:44Z._
