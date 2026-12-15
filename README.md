@@ -38,22 +38,22 @@ Total: **115,243** lines of code across **504** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,268 · **Forks**: 102 · **Open issues**: 889 · **Contributors**: 63
+- **Stars**: 1,271 · **Forks**: 101 · **Open issues**: 889 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 788 · **Open PRs**: 14 · **Closed issues**: 856 · **Open issues**: 33 · **Commits**: 941
+- **Releases**: 122 · **Merged PRs**: 788 · **Open PRs**: 17 · **Closed issues**: 856 · **Open issues**: 33 · **Commits**: 941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 7 | 50 | 12 | 9 | 1 | 57 |
-| last60d | 2026-10-15 | 9 | 71 | 14 | 15 | 1 | 105 |
-| 90d | 2026-09-15 | 11 | 89 | 14 | 17 | 1 | 126 |
-| last180d | 2026-06-17 | 20 | 164 | 14 | 107 | 32 | 169 |
-| 360d | 2025-12-19 | 100 | 767 | 14 | 821 | 33 | 782 |
-| last720d | 2024-12-24 | 100 | 788 | 14 | 856 | 33 | 941 |
+| 30d | 2026-11-15 | 6 | 50 | 15 | 9 | 1 | 57 |
+| last60d | 2026-10-16 | 9 | 70 | 16 | 15 | 1 | 105 |
+| 90d | 2026-09-16 | 11 | 89 | 17 | 17 | 1 | 126 |
+| last180d | 2026-06-18 | 20 | 159 | 17 | 107 | 32 | 169 |
+| 360d | 2025-12-20 | 100 | 767 | 17 | 821 | 33 | 782 |
+| last720d | 2024-12-25 | 100 | 788 | 17 | 856 | 33 | 941 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for matcha lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:27:44Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:27:05Z._
