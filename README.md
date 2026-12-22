@@ -33,27 +33,27 @@ Total: **115,761** lines of code across **509** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightlyv0` (2026-12-12)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,278 · **Forks**: 101 · **Open issues**: 891 · **Contributors**: 64
+- **Stars**: 1,279 · **Forks**: 102 · **Open issues**: 891 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 798 · **Open PRs**: 20 · **Closed issues**: 857 · **Open issues**: 34 · **Commits**: 951
+- **Releases**: 122 · **Merged PRs**: 799 · **Open PRs**: 21 · **Closed issues**: 857 · **Open issues**: 34 · **Commits**: 952
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 5 | 58 | 18 | 8 | 3 | 57 |
-| last60d | 2026-10-22 | 9 | 72 | 18 | 13 | 3 | 114 |
-| 90d | 2026-09-22 | 11 | 99 | 20 | 17 | 3 | 132 |
-| last180d | 2026-06-24 | 19 | 146 | 20 | 35 | 3 | 163 |
-| 360d | 2025-12-26 | 100 | 777 | 20 | 822 | 34 | 788 |
-| last720d | 2024-12-31 | 100 | 798 | 20 | 857 | 34 | 951 |
+| 30d | 2026-11-22 | 5 | 59 | 19 | 8 | 3 | 58 |
+| last60d | 2026-10-23 | 9 | 73 | 19 | 13 | 3 | 115 |
+| 90d | 2026-09-23 | 11 | 100 | 21 | 17 | 3 | 133 |
+| last180d | 2026-06-25 | 18 | 143 | 21 | 35 | 3 | 164 |
+| 360d | 2025-12-27 | 100 | 778 | 21 | 822 | 34 | 789 |
+| last720d | 2025-01-01 | 100 | 799 | 21 | 857 | 34 | 952 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for matcha lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:28:34Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:44:03Z._
