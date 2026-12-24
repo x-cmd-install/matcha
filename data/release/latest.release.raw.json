@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 588,
       "digest": "sha256:3b2230a1bc2fae8aa4509549bd5d9c170f77e10d3d184ceb910fd794ba4c0dac",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-12-12T16:30:04Z",
       "updated_at": "2026-12-12T16:30:05Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8592621,
       "digest": "sha256:6129c0b326e9d9b9c2062b5f8da1cab078988a2e0e92e13f78c9661255c76a30",
-      "download_count": 42,
+      "download_count": 46,
       "created_at": "2026-12-12T16:30:02Z",
       "updated_at": "2026-12-12T16:30:03Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9503383,
       "digest": "sha256:674a5624dcaea36f57ae45a2f4463e36e4adfe4f7aaddd746f707230cff8958d",
-      "download_count": 219,
+      "download_count": 235,
       "created_at": "2026-12-12T16:30:03Z",
       "updated_at": "2026-12-12T16:30:04Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8745606,
       "digest": "sha256:eeca626f140158ee6b96539576a48ef27184ca0cd898a3a8776eae6da5c0946d",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-12T16:30:03Z",
       "updated_at": "2026-12-12T16:30:04Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8367030,
       "digest": "sha256:2899cee2e373b8787f73ec5be7c438237d841b506e6921b1458d9f8f27e012a2",
-      "download_count": 264,
+      "download_count": 290,
       "created_at": "2026-12-12T16:30:02Z",
       "updated_at": "2026-12-12T16:30:02Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_windows_amd64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7512124,
       "digest": "sha256:ea817065f8fb87ddc75d97d6e2560a21a9e251ce6186558400f44b79f6b0410a",
-      "download_count": 155,
+      "download_count": 172,
       "created_at": "2026-12-12T16:30:02Z",
       "updated_at": "2026-12-12T16:30:03Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.8.1/matcha_1.8.1_windows_arm64.zip"
