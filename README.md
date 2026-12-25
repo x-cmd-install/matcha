@@ -33,27 +33,27 @@ Total: **115,802** lines of code across **509** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightlyv0` (2026-12-12)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,284 · **Forks**: 102 · **Open issues**: 892 · **Contributors**: 64
+- **Stars**: 1,286 · **Forks**: 102 · **Open issues**: 892 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 799 · **Open PRs**: 21 · **Closed issues**: 858 · **Open issues**: 34 · **Commits**: 953
+- **Releases**: 122 · **Merged PRs**: 799 · **Open PRs**: 21 · **Closed issues**: 858 · **Open issues**: 34 · **Commits**: 954
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 4 | 53 | 19 | 9 | 3 | 59 |
-| last60d | 2026-10-25 | 9 | 73 | 19 | 14 | 3 | 116 |
-| 90d | 2026-09-25 | 11 | 100 | 21 | 18 | 3 | 134 |
-| last180d | 2026-06-27 | 17 | 142 | 21 | 36 | 3 | 165 |
-| 360d | 2025-12-29 | 100 | 774 | 21 | 821 | 34 | 790 |
-| last720d | 2025-01-03 | 100 | 799 | 21 | 858 | 34 | 953 |
+| 30d | 2026-11-25 | 4 | 52 | 19 | 9 | 3 | 60 |
+| last60d | 2026-10-26 | 9 | 73 | 19 | 14 | 3 | 117 |
+| 90d | 2026-09-26 | 11 | 100 | 21 | 18 | 3 | 135 |
+| last180d | 2026-06-28 | 17 | 140 | 21 | 36 | 3 | 166 |
+| 360d | 2025-12-30 | 100 | 774 | 21 | 821 | 34 | 791 |
+| last720d | 2025-01-04 | 100 | 799 | 21 | 858 | 34 | 954 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for matcha lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:48Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:54:58Z._
