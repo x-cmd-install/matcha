@@ -38,7 +38,7 @@ Total: **132,615** lines of code across **599** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,298 · **Forks**: 106 · **Open issues**: 894 · **Contributors**: 64
+- **Stars**: 1,302 · **Forks**: 106 · **Open issues**: 894 · **Contributors**: 64
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **132,615** lines of code across **599** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 5 | 122 | 24 | 11 | 3 | 129 |
-| last60d | 2026-10-30 | 10 | 141 | 24 | 15 | 3 | 182 |
-| 90d | 2026-09-30 | 11 | 164 | 26 | 19 | 3 | 196 |
-| last180d | 2026-07-02 | 17 | 206 | 26 | 35 | 3 | 221 |
-| 360d | 2026-01-03 | 100 | 833 | 26 | 818 | 34 | 837 |
-| last720d | 2025-01-08 | 100 | 869 | 26 | 860 | 34 | 1024 |
+| 30d | 2026-11-30 | 4 | 122 | 24 | 11 | 3 | 129 |
+| last60d | 2026-10-31 | 10 | 138 | 24 | 15 | 3 | 182 |
+| 90d | 2026-10-01 | 11 | 164 | 26 | 19 | 3 | 196 |
+| last180d | 2026-07-03 | 17 | 204 | 26 | 35 | 3 | 221 |
+| 360d | 2026-01-04 | 98 | 827 | 26 | 812 | 34 | 837 |
+| last720d | 2025-01-09 | 100 | 869 | 26 | 860 | 34 | 1024 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for matcha lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:00:01Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:23Z._
