@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 588,
       "digest": "sha256:a0d28e2cf7239c4cb74fa87526eba7421fa3fc0a6ab0b9a83c77daa2bb081f04",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-12-26T07:25:53Z",
       "updated_at": "2026-12-26T07:25:53Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8878546,
       "digest": "sha256:cb4aef17da86eb803352ee47b51a05ecbce8090a2b2cbb24a1e9f2d4912bc623",
-      "download_count": 28,
+      "download_count": 31,
       "created_at": "2026-12-26T07:25:48Z",
       "updated_at": "2026-12-26T07:25:50Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9818995,
       "digest": "sha256:eafd8da45efe647d23baa751c526dd77c2db3d2f6a6be4cb76e080dedcd82245",
-      "download_count": 128,
+      "download_count": 147,
       "created_at": "2026-12-26T07:25:51Z",
       "updated_at": "2026-12-26T07:25:52Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9033658,
       "digest": "sha256:088e825706ed1be9318c442a136d891795d10376e107fc150a7d6eca4090b527",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-26T07:25:51Z",
       "updated_at": "2026-12-26T07:26:03Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8690187,
       "digest": "sha256:08988518b5ce12832fcf76d7f3f4ceb00531b38b50c2768ccbaa6c2728b9245e",
-      "download_count": 135,
+      "download_count": 159,
       "created_at": "2026-12-26T07:25:48Z",
       "updated_at": "2026-12-26T07:25:59Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_windows_amd64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7798543,
       "digest": "sha256:b70ca4f4b806d5b682627c44be6fe3ad8166ffb4a512fc3724f9baa9697b140e",
-      "download_count": 83,
+      "download_count": 104,
       "created_at": "2026-12-26T07:25:50Z",
       "updated_at": "2026-12-26T07:25:51Z",
       "browser_download_url": "https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_windows_arm64.zip"
