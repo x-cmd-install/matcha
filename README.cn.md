@@ -14,12 +14,12 @@ x install matcha
 
 ## 代码洞察
 
-合计: **132,615** 行代码（覆盖前 5 种语言、共 **599** 个文件）。
+合计: **133,112** 行代码（覆盖前 5 种语言、共 **599** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 108,197 | 13,380 | 11,859 | 533 |
-| Json | 9,932 | 0 | 0 | 17 |
+| Go | 108,650 | 13,432 | 11,892 | 533 |
+| Json | 9,976 | 0 | 0 | 17 |
 | C | 8,351 | 93 | 1,160 | 5 |
 | Jsx | 1,395 | 13 | 50 | 2 |
 | Lua | 1,227 | 138 | 227 | 42 |
@@ -32,40 +32,40 @@ x install matcha
 
 ## 发布
 
-- **最新版本**: `nightlyv0` (2026-12-26)
-- **最近提交**: 2026-12-26
+- **最新版本**: `v1.9.1` (2026-12-31)
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 1,305 · **Fork**: 106 · **开放 issue**: 895 · **贡献者**: 64
+- **Star**: 1,306 · **Fork**: 106 · **开放 issue**: 895 · **贡献者**: 64
 
 ## 累计统计
 
-- **发布数**: 123 · **已合并 PR**: 869 · **开放 PR**: 26 · **已关闭 issue**: 860 · **开放 issue**: 35 · **提交数**: 1024
+- **发布数**: 124 · **已合并 PR**: 872 · **开放 PR**: 26 · **已关闭 issue**: 862 · **开放 issue**: 33 · **提交数**: 1027
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 4 | 122 | 24 | 11 | 4 | 129 |
-| last60d | 2026-11-01 | 9 | 138 | 24 | 14 | 4 | 182 |
-| 90d | 2026-10-02 | 11 | 164 | 26 | 19 | 4 | 196 |
-| last180d | 2026-07-04 | 17 | 199 | 26 | 35 | 4 | 221 |
-| 360d | 2026-01-05 | 97 | 824 | 26 | 812 | 35 | 837 |
-| last720d | 2025-01-10 | 100 | 869 | 26 | 860 | 35 | 1024 |
+| 30d | 2026-12-02 | 5 | 124 | 24 | 13 | 2 | 132 |
+| last60d | 2026-11-02 | 10 | 141 | 24 | 16 | 2 | 185 |
+| 90d | 2026-10-03 | 12 | 167 | 26 | 21 | 2 | 199 |
+| last180d | 2026-07-05 | 17 | 197 | 26 | 36 | 2 | 224 |
+| 360d | 2026-01-06 | 95 | 825 | 26 | 814 | 33 | 840 |
+| last720d | 2025-01-11 | 100 | 872 | 26 | 862 | 33 | 1027 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/floatpane/matcha/releases/download/v1.9.0/checksums.txt) | 588 B | `other` |
-| [matcha_1.9.0_darwin_amd64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_darwin_amd64.tar.gz) | 9.0 MiB | `native/darwin/x64` |
-| [matcha_1.9.0_darwin_arm64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_darwin_arm64.tar.gz) | 8.5 MiB | `native/darwin/arm64` |
-| [matcha_1.9.0_linux_amd64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_linux_amd64.tar.gz) | 9.4 MiB | `native/linux/x64` |
-| [matcha_1.9.0_linux_arm64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_linux_arm64.tar.gz) | 8.6 MiB | `native/linux/arm64` |
-| [matcha_1.9.0_windows_amd64.zip](https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_windows_amd64.zip) | 8.3 MiB | `native/win/x64` |
-| [matcha_1.9.0_windows_arm64.zip](https://github.com/floatpane/matcha/releases/download/v1.9.0/matcha_1.9.0_windows_arm64.zip) | 7.4 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/floatpane/matcha/releases/download/v1.9.1/checksums.txt) | 588 B | `other` |
+| [matcha_1.9.1_darwin_amd64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_darwin_amd64.tar.gz) | 9.0 MiB | `native/darwin/x64` |
+| [matcha_1.9.1_darwin_arm64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_darwin_arm64.tar.gz) | 8.5 MiB | `native/darwin/arm64` |
+| [matcha_1.9.1_linux_amd64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_linux_amd64.tar.gz) | 9.4 MiB | `native/linux/x64` |
+| [matcha_1.9.1_linux_arm64.tar.gz](https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_linux_arm64.tar.gz) | 8.6 MiB | `native/linux/arm64` |
+| [matcha_1.9.1_windows_amd64.zip](https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_windows_amd64.zip) | 8.3 MiB | `native/win/x64` |
+| [matcha_1.9.1_windows_arm64.zip](https://github.com/floatpane/matcha/releases/download/v1.9.1/matcha_1.9.1_windows_arm64.zip) | 7.4 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ matcha 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:12:50Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:46:55Z._
