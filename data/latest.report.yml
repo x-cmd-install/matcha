@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.9.1"
   latestRelease: "v1.9.1"
   latestPrerelease: "nightlyv0"
-  collectedAt: 2027-01-01T06:46:44Z
+  collectedAt: 2027-01-02T06:07:47Z
 timeline:
   created: 2025-07-28
   lastCommit: 2026-12-31
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-31
   lastPrerelease: 2026-12-31
 popularity:
-  star: 1306
+  star: 1308
   watcher: 3
   fork: 106
   release: 124
@@ -34,15 +34,15 @@ language:
 totalBytes: 4784326
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 5
-    mergedPR: 124
+    mergedPR: 121
     openPR: 24
     closedIssue: 13
     openIssue: 2
     commit: 132
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 10
     mergedPR: 141
     openPR: 24
@@ -50,31 +50,31 @@ recent:
     openIssue: 2
     commit: 185
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 12
-    mergedPR: 167
+    mergedPR: 160
     openPR: 26
     closedIssue: 21
     openIssue: 2
     commit: 199
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 17
-    mergedPR: 197
+    mergedPR: 196
     openPR: 26
     closedIssue: 36
     openIssue: 2
     commit: 224
   last360d:
-    since: 2026-01-06
-    release: 95
+    since: 2026-01-07
+    release: 94
     mergedPR: 825
     openPR: 26
     closedIssue: 814
     openIssue: 33
     commit: 840
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 872
     openPR: 26
@@ -90,7 +90,7 @@ total:
   commit: 1027
 ---
 path: /home/runner/.x-repo/github.com/floatpane/matcha
-collectedAt: 2027-01-01T06:46:49Z
+collectedAt: 2027-01-02T06:07:54Z
 loc:
   Go:
     code: 108650
@@ -185,4 +185,4 @@ total:
 ---
 
 ---
-{"id":505139583,"author":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPT7hsM4eG9F_","tag_name":"v1.9.1","target_commitish":"master","name":"v1.9.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T08:56:08Z","updated_at":"2026-12-31T09:11:18Z","published_at":"2026-12-31T09:11:18Z","assets":[{"id":977057746,"node_id":"RA_kwDOPT7hsM46PLfS","name":"checksums.txt","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":588,"digest":"sha256:7a034c66d169b3c31b2579cbbd9b27556e2cd3a1180d56302f6f967e82aa58bc","download_count":24,"created_at":"2026-12-31T09:11:06Z","updated_at":"2026-12-31T09:11:07Z"},{"id":977057502,"node_id":"RA_kwDOPT7hsM46PLbe","name":"matcha_1.9.1_darwin_amd64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9487288,"digest":"sha256:1bcf07396ac25b155e8b57105f9d0c3d6f14e73fa8bf27fbddb3a1c2b5ca52ee","download_count":2,"created_at":"2026-12-31T09:11:03Z","updated_at":"2026-12-31T09:11:04Z"},{"id":977057495,"node_id":"RA_kwDOPT7hsM46PLbX","name":"matcha_1.9.1_darwin_arm64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":8886301,"digest":"sha256:b737acc3e0d6f58b50dd3df15129c0c779c7a837600a32116d50c2e7205ca062","download_count":11,"created_at":"2026-12-31T09:11:03Z","updated_at":"2026-12-31T09:11:04Z"},{"id":977057608,"node_id":"RA_kwDOPT7hsM46PLdI","name":"matcha_1.9.1_linux_amd64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9825165,"digest":"sha256:0065ca027c4c464c0bce5ce0596e10249a8bd1b365b557131ed8e8091aa6a518","download_count":23,"created_at":"2026-12-31T09:11:05Z","updated_at":"2026-12-31T09:11:06Z"},{"id":977057725,"node_id":"RA_kwDOPT7hsM46PLe9","name":"matcha_1.9.1_linux_arm64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9038045,"digest":"sha256:832739028fb4903409aaa7e2ab1b2f090daf025768538b444a0b90898025413e","download_count":5,"created_at":"2026-12-31T09:11:06Z","updated_at":"2026-12-31T09:11:08Z"},{"id":977057585,"node_id":"RA_kwDOPT7hsM46PLcx","name":"matcha_1.9.1_windows_amd64.zip","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8687931,"digest":"sha256:02fbd1f753874387c1691c0f1e2cd31fc235b15e21305e4da835daf5f2bef755","download_count":60,"created_at":"2026-12-31T09:11:05Z","updated_at":"2026-12-31T09:11:06Z"},{"id":977057503,"node_id":"RA_kwDOPT7hsM46PLbf","name":"matcha_1.9.1_windows_arm64.zip","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7807507,"digest":"sha256:037f46f631edf3e31eeedcf1ced8f17ca8b2a0409b4dead240b68f4ce625d129","download_count":35,"created_at":"2026-12-31T09:11:03Z","updated_at":"2026-12-31T09:11:17Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at v1.9.1 -->\n\n## What's Changed\n### Other Changes\n* fix(maildir): let accounts send mail through SMTP by @andrinoff in https://github.com/floatpane/matcha/pull/1956\n* fix(tui): ask before discarding account changes by @andrinoff in https://github.com/floatpane/matcha/pull/1958\n* fix(images): draw sharp images in iTerm2 by @andrinoff in https://github.com/floatpane/matcha/pull/1957\n\n\n**Full Changelog**: https://github.com/floatpane/matcha/compare/v1.9.0...v1.9.1\n\n---\nThis version is also available on **[Snapcraft](https://snapcraft.io/matcha)**, **Homebrew**, **[Flatpak](https://matcha.email/matcha.flatpakref)**!\n\nView the [installation instructions](https://docs.matcha.email/installation) for more details.\n\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":1,"rocket":0,"eyes":0},"mentions_count":1}
+{"id":505139583,"author":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPT7hsM4eG9F_","tag_name":"v1.9.1","target_commitish":"master","name":"v1.9.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T08:56:08Z","updated_at":"2026-12-31T09:11:18Z","published_at":"2026-12-31T09:11:18Z","assets":[{"id":977057746,"node_id":"RA_kwDOPT7hsM46PLfS","name":"checksums.txt","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":588,"digest":"sha256:7a034c66d169b3c31b2579cbbd9b27556e2cd3a1180d56302f6f967e82aa58bc","download_count":27,"created_at":"2026-12-31T09:11:06Z","updated_at":"2026-12-31T09:11:07Z"},{"id":977057502,"node_id":"RA_kwDOPT7hsM46PLbe","name":"matcha_1.9.1_darwin_amd64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9487288,"digest":"sha256:1bcf07396ac25b155e8b57105f9d0c3d6f14e73fa8bf27fbddb3a1c2b5ca52ee","download_count":3,"created_at":"2026-12-31T09:11:03Z","updated_at":"2026-12-31T09:11:04Z"},{"id":977057495,"node_id":"RA_kwDOPT7hsM46PLbX","name":"matcha_1.9.1_darwin_arm64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":8886301,"digest":"sha256:b737acc3e0d6f58b50dd3df15129c0c779c7a837600a32116d50c2e7205ca062","download_count":16,"created_at":"2026-12-31T09:11:03Z","updated_at":"2026-12-31T09:11:04Z"},{"id":977057608,"node_id":"RA_kwDOPT7hsM46PLdI","name":"matcha_1.9.1_linux_amd64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9825165,"digest":"sha256:0065ca027c4c464c0bce5ce0596e10249a8bd1b365b557131ed8e8091aa6a518","download_count":69,"created_at":"2026-12-31T09:11:05Z","updated_at":"2026-12-31T09:11:06Z"},{"id":977057725,"node_id":"RA_kwDOPT7hsM46PLe9","name":"matcha_1.9.1_linux_arm64.tar.gz","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":9038045,"digest":"sha256:832739028fb4903409aaa7e2ab1b2f090daf025768538b444a0b90898025413e","download_count":6,"created_at":"2026-12-31T09:11:06Z","updated_at":"2026-12-31T09:11:08Z"},{"id":977057585,"node_id":"RA_kwDOPT7hsM46PLcx","name":"matcha_1.9.1_windows_amd64.zip","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8687931,"digest":"sha256:02fbd1f753874387c1691c0f1e2cd31fc235b15e21305e4da835daf5f2bef755","download_count":99,"created_at":"2026-12-31T09:11:05Z","updated_at":"2026-12-31T09:11:06Z"},{"id":977057503,"node_id":"RA_kwDOPT7hsM46PLbf","name":"matcha_1.9.1_windows_arm64.zip","label":"","uploader":{"login":"floatpanebot","id":278062430,"node_id":"U_kgDOEJLlXg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7807507,"digest":"sha256:037f46f631edf3e31eeedcf1ced8f17ca8b2a0409b4dead240b68f4ce625d129","download_count":59,"created_at":"2026-12-31T09:11:03Z","updated_at":"2026-12-31T09:11:17Z"}],"body":"<!-- Release notes generated using configuration in .github/release.yml at v1.9.1 -->\n\n## What's Changed\n### Other Changes\n* fix(maildir): let accounts send mail through SMTP by @andrinoff in https://github.com/floatpane/matcha/pull/1956\n* fix(tui): ask before discarding account changes by @andrinoff in https://github.com/floatpane/matcha/pull/1958\n* fix(images): draw sharp images in iTerm2 by @andrinoff in https://github.com/floatpane/matcha/pull/1957\n\n\n**Full Changelog**: https://github.com/floatpane/matcha/compare/v1.9.0...v1.9.1\n\n---\nThis version is also available on **[Snapcraft](https://snapcraft.io/matcha)**, **Homebrew**, **[Flatpak](https://matcha.email/matcha.flatpakref)**!\n\nView the [installation instructions](https://docs.matcha.email/installation) for more details.\n\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":1,"rocket":0,"eyes":0},"mentions_count":1}
